@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/classical-6e850b4b-1745-4f33-ab27-53b4bffd1eae/styles.css">
+<script src="_ds/classical-6e850b4b-1745-4f33-ab27-53b4bffd1eae/_ds_bundle.js"></script>
+<style>
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.45; } }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; text-wrap: pretty; }
+input[type="range"] { -webkit-appearance: none; appearance: none; height: 2px; background: var(--color-divider); border-radius: 2px; outline: none; }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; border-radius: 50%; background: var(--color-accent); border: 2px solid var(--color-bg); box-shadow: var(--shadow-sm); cursor: pointer; }
+input[type="range"]::-moz-range-thumb { width: 16px; height: 16px; border-radius: 50%; background: var(--color-accent); border: 2px solid var(--color-bg); box-shadow: var(--shadow-sm); cursor: pointer; }
+</style>
+</helmet>
+
+<div style="background:var(--color-bg);color:var(--color-text);min-height:100vh;">
+
+<nav class="nav" style="padding-inline:max(28px, calc((100% - 1200px) / 2 + 28px));">
+  <span class="nav-brand">SolarGTM Advisor</span>
+  <a href="#how" aria-current="location">How it works</a>
+  <a href="#demo">Live demo</a>
+  <a href="#stack">Stack</a>
+  <a href="#skills">Skills</a>
+  <a href="#about">About</a>
+  <button type="button" class="btn btn-primary" onClick="{{ scrollToDemo }}">Try the live demo</button>
+</nav>
+
+<div style="max-width:1200px;margin:0 auto;padding:0 28px;">
+
+  <!-- HERO -->
+  <section style="padding:72px 0 56px;">
+    <span class="tag tag-outline" style="margin-bottom:18px;white-space:nowrap;">Python · LangGraph · SQL</span>
+    <h1 style="font-family:var(--font-heading);font-weight:400;font-size:clamp(40px,6vw,76px);line-height:1.08;letter-spacing:-0.01em;margin:20px 0 0;max-width:16ch;">An agentic AI team that writes your solar go-to-market plan in minutes, not weeks.</h1>
+    <p style="font-size:18px;line-height:1.6;max-width:62ch;color:color-mix(in srgb, var(--color-text) 78%, transparent);margin:24px 0 0;">Six specialist marketing agents — market sizing, competitor intelligence, personas, channel mix, messaging and synthesis — run in sequence behind one orchestrator, turning a market brief into a consulting-grade launch plan for a solar or renewables product.</p>
+    <div style="display:flex;gap:13.8px;flex-wrap:wrap;margin-top:28px;">
+      <button type="button" class="btn btn-primary" onClick="{{ scrollToDemo }}">Try the live demo<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+      <a href="#how" class="btn btn-ghost">See how it works</a>
+    </div>
+  </section>
+
+  <hr class="hr" />
+
+  <!-- PROBLEM -->
+  <section style="padding:56px 0;">
+    <h6 style="color:color-mix(in srgb, var(--color-text) 55%, transparent);">The 2026 squeeze</h6>
+    <h2 style="margin-top:8px;max-width:26ch;">Solar customer acquisition got a lot more expensive, right as the market got smaller.</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18.4px;margin-top:32px;">
+      <div class="card elev-sm">
+        <p style="font-family:var(--font-heading);font-weight:400;font-size:44px;font-feature-settings:'tnum' 1;margin:0;">40%</p>
+        <div class="card-title" style="margin-top:6px;">Rise in blended CAC</div>
+        <p class="card-body">Residential CAC is projected to spike from a $0.60/watt low in 2025 to $0.84/watt in 2026.</p>
+      </div>
+      <div class="card elev-sm">
+        <p style="font-family:var(--font-heading);font-weight:400;font-size:44px;font-feature-settings:'tnum' 1;margin:0;">18–21%</p>
+        <div class="card-title" style="margin-top:6px;">Residential contraction</div>
+        <p class="card-body">Installs are forecast down after Section 25D's federal tax credit expired December 31, 2025.</p>
+      </div>
+      <div class="card elev-sm">
+        <p style="font-family:var(--font-heading);font-weight:400;font-size:44px;font-feature-settings:'tnum' 1;margin:0;">$196</p>
+        <div class="card-title" style="margin-top:6px;">Avg. SEO lead cost</div>
+        <p class="card-body">Vs. $20–$50 for a door-to-door lead — cheaper leads still need the right channel mix to convert.</p>
+      </div>
+    </div>
+    <p style="margin-top:20px;font-size:15.5px;color:color-mix(in srgb, var(--color-text) 78%, transparent);max-width:70ch;">Entering a new market blind — wrong persona, wrong channel split, wrong offer — is now the fastest way to burn a marketing budget. SolarGTM Advisor exists to make that first 90 days deliberate.</p>
+    <p style="margin-top:8px;font-size:12px;color:color-mix(in srgb, var(--color-text) 50%, transparent);">Source: Wood Mackenzie U.S. Distributed Solar Customer Acquisition Cost Outlook 2026; SEIA.</p>
+  </section>
+
+  <hr class="hr" />
+
+  <!-- HOW IT WORKS -->
+  <section id="how" style="padding:56px 0;">
+    <h6 style="color:color-mix(in srgb, var(--color-text) 55%, transparent);">How it works</h6>
+    <h2 style="margin-top:8px;">One orchestrator, six specialist agents.</h2>
+    <p style="font-size:15.5px;color:color-mix(in srgb, var(--color-text) 78%, transparent);max-width:64ch;margin-top:8px;">The Lead GTM Strategist dispatches six agents in sequence, each returning structured findings that feed the final synthesis.</p>
+
+    <div style="display:flex;justify-content:center;margin-top:40px;">
+      <div class="card elev-md" style="max-width:340px;text-align:center;border-color:var(--color-accent);">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 8px;"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg>
+        <div class="card-title">Orchestrator</div>
+        <p class="card-body">Lead GTM Strategist — briefs each specialist, reconciles findings, and synthesizes the final plan.</p>
+      </div>
+    </div>
+
+    <div style="position:relative;height:28px;max-width:900px;margin:0 auto;">
+      <svg width="100%" height="28" preserveAspectRatio="none" style="position:absolute;inset:0;overflow:visible;">
+        <line x1="50%" y1="0" x2="8%" y2="28" stroke="var(--color-divider)" stroke-width="1" />
+        <line x1="50%" y1="0" x2="24.8%" y2="28" stroke="var(--color-divider)" stroke-width="1" />
+        <line x1="50%" y1="0" x2="41.6%" y2="28" stroke="var(--color-divider)" stroke-width="1" />
+        <line x1="50%" y1="0" x2="58.4%" y2="28" stroke="var(--color-divider)" stroke-width="1" />
+        <line x1="50%" y1="0" x2="75.2%" y2="28" stroke="var(--color-divider)" stroke-width="1" />
+        <line x1="50%" y1="0" x2="92%" y2="28" stroke="var(--color-divider)" stroke-width="1" />
+      </svg>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:13.8px;">
+      <div class="card elev-sm" style-hover="border-color: var(--color-accent);">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-700)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:6px;"><line x1="12" x2="12" y1="20" y2="10"></line><line x1="18" x2="18" y1="20" y2="4"></line><line x1="6" x2="6" y1="20" y2="16"></line></svg>
+        <div class="card-title" style="font-size:16px;">Market &amp; Demand</div>
+        <p class="card-body" style="font-size:13.5px;">TAM/SAM, demand drivers, ITC/25D &amp; net-metering policy, utility rates.</p>
+      </div>
+      <div class="card elev-sm" style-hover="border-color: var(--color-accent);">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-700)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:6px;"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>
+        <div class="card-title" style="font-size:16px;">Competitor Intelligence</div>
+        <p class="card-body" style="font-size:13.5px;">Local installers, positioning, offers, channels, review sentiment.</p>
+      </div>
+      <div class="card elev-sm" style-hover="border-color: var(--color-accent);">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-700)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:6px;"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        <div class="card-title" style="font-size:16px;">Persona &amp; Segmentation</div>
+        <p class="card-body" style="font-size:13.5px;">Personas by region, property type, credit profile, motivation.</p>
+      </div>
+      <div class="card elev-sm" style-hover="border-color: var(--color-accent);">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-700)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:6px;"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+        <div class="card-title" style="font-size:16px;">Channel &amp; Budget Mix</div>
+        <p class="card-body" style="font-size:13.5px;">CAC/CPL by channel, budget split, speed-to-lead rule.</p>
+      </div>
+      <div class="card elev-sm" style-hover="border-color: var(--color-accent);">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-700)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:6px;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+        <div class="card-title" style="font-size:16px;">Messaging &amp; Campaign</div>
+        <p class="card-body" style="font-size:13.5px;">Value props, ad angles, landing hooks, incentive framing.</p>
+      </div>
+      <div class="card elev-sm" style-hover="border-color: var(--color-accent);">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-700)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:6px;"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg>
+        <div class="card-title" style="font-size:16px;">GTM Synthesizer</div>
+        <p class="card-body" style="font-size:13.5px;">Opportunity score, 90-day roadmap, budget, KPI targets.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="hr" />
+
+  <!-- DEMO -->
+  <section id="demo" style="padding:56px 0;">
+    <h6 style="color:color-mix(in srgb, var(--color-text) 55%, transparent);">Live demo</h6>
+    <h2 style="margin-top:8px;">Run the agent team on a market brief.</h2>
+    <p style="font-size:15.5px;color:color-mix(in srgb, var(--color-text) 78%, transparent);max-width:64ch;margin-top:8px;">Enter a product, target market and monthly budget. The report below is generated by rule-based logic anchored to 2026 solar market benchmarks — no live API calls — and scales with your inputs.</p>
+
+    <div class="card elev-md" style="margin-top:28px;max-width:760px;">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18.4px;">
+        <div class="field">
+          <label htmlFor="product">Product</label>
+          <select class="input" id="product" value="{{ form.product }}" onChange="{{ setProduct }}">
+            <option value="Residential Solar">Residential Solar</option>
+            <option value="Commercial Solar">Commercial Solar</option>
+            <option value="Solar + Storage">Solar + Storage</option>
+          </select>
+        </div>
+        <div class="field">
+          <label htmlFor="market">Target market</label>
+          <select class="input" id="market" value="{{ form.market }}" onChange="{{ setMarket }}">
+            <option value="Austin, TX">Austin, TX</option>
+            <option value="Phoenix, AZ">Phoenix, AZ</option>
+            <option value="Denver, CO">Denver, CO</option>
+            <option value="Tampa, FL">Tampa, FL</option>
+            <option value="Sacramento, CA">Sacramento, CA</option>
+            <option value="Raleigh, NC">Raleigh, NC</option>
+            <option value="Las Vegas, NV">Las Vegas, NV</option>
+            <option value="Salt Lake City, UT">Salt Lake City, UT</option>
+          </select>
+        </div>
+      </div>
+      <div class="field" style="margin-top:13.8px;">
+        <label htmlFor="budget">Monthly budget — {{ budgetLabel }}</label>
+        <input type="range" id="budget" min="5000" max="100000" step="1000" value="{{ form.budget }}" onChange="{{ setBudget }}" style="width:100%;" />
+      </div>
+      <button type="button" class="btn btn-primary btn-block" style="margin-top:18.4px;" onClick="{{ runAgents }}" disabled="{{ running }}">{{ runLabel }}</button>
+
+      <sc-if value="{{ showAgentRun }}">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:9.2px;margin-top:20px;">
+          <sc-for list="{{ agentRunStatus }}" as="a" hint-placeholder-count="6">
+            <div class="card" style="{{ a.cardStyle }}">
+              <div style="{{ a.dotStyle }}"></div>
+              <div style="font-size:12.5px;font-family:var(--font-heading);font-weight:600;">{{ a.name }}</div>
+              <div style="font-size:11px;color:color-mix(in srgb, var(--color-text) 60%, transparent);margin-top:2px;">{{ a.status }}</div>
+            </div>
+          </sc-for>
+        </div>
+      </sc-if>
+    </div>
+
+    <sc-if value="{{ showReport }}" hint-placeholder-val="{{ false }}">
+      <div style="margin-top:44px;">
+        <hr class="hr" />
+        <div style="display:flex;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-top:24px;">
+          <div>
+            <div style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:color-mix(in srgb, var(--color-text) 55%, transparent);">Market opportunity score</div>
+            <div style="font-family:var(--font-heading);font-weight:400;font-size:96px;line-height:1;color:var(--color-accent);font-feature-settings:'tnum' 1;margin-top:6px;">{{ report.score }}</div>
+          </div>
+          <p style="font-size:15px;max-width:44ch;color:color-mix(in srgb, var(--color-text) 78%, transparent);margin-bottom:8px;">{{ report.scoreRationale }}</p>
+        </div>
+
+        <h3 style="margin-top:40px;">Buyer personas</h3>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13.8px;margin-top:12px;">
+          <sc-for list="{{ report.personas }}" as="p" hint-placeholder-count="3">
+            <div class="card elev-sm">
+              <div class="card-kicker">{{ p.role }}</div>
+              <div class="card-title">{{ p.name }}</div>
+              <p class="card-body"><strong>Motivation:</strong> {{ p.motivation }}</p>
+              <p class="card-body"><strong>Key message:</strong> {{ p.message }}</p>
+            </div>
+          </sc-for>
+        </div>
+
+        <h3 style="margin-top:40px;">Competitor battlecards</h3>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13.8px;margin-top:12px;">
+          <sc-for list="{{ report.competitors }}" as="c" hint-placeholder-count="3">
+            <div class="card elev-sm">
+              <div class="card-title">{{ c.name }}</div>
+              <p class="card-body"><strong>Positioning:</strong> {{ c.positioning }}</p>
+              <p class="card-body"><strong>Gap to exploit:</strong> {{ c.gap }}</p>
+            </div>
+          </sc-for>
+        </div>
+
+        <h3 style="margin-top:40px;">Channel &amp; budget mix</h3>
+        <div style="display:grid;grid-template-columns:1.1fr 1fr;gap:24px;margin-top:12px;align-items:start;">
+          <table class="table">
+            <thead><tr><th>Channel</th><th>Budget %</th><th>Est. CAC</th><th>Est. CPL</th></tr></thead>
+            <tbody>
+              <sc-for list="{{ report.channels }}" as="ch" hint-placeholder-count="6">
+                <tr><td>{{ ch.name }}</td><td>{{ ch.pctLabel }}</td><td>{{ ch.cacLabel }}</td><td>{{ ch.cplLabel }}</td></tr>
+              </sc-for>
+            </tbody>
+          </table>
+          <div style="display:grid;gap:8px;">
+            <sc-for list="{{ report.channels }}" as="ch" hint-placeholder-count="6">
+              <div>
+                <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px;"><span>{{ ch.name }}</span><span class="text-muted">{{ ch.pctLabel }}</span></div>
+                <div style="height:8px;background:var(--color-surface);border-radius:var(--radius-sm);overflow:hidden;">
+                  <div style="{{ ch.barStyle }}"></div>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+        <p style="margin-top:10px;font-size:12px;color:color-mix(in srgb, var(--color-text) 50%, transparent);">CAC/CPL anchored to 2026 channel benchmarks (SurgePV, Wood Mackenzie): SEO ≈ $196 CPL; door-to-door ≈ $20–$50 CPL at ~10% appointment rate.</p>
+
+        <h3 style="margin-top:40px;">Messaging matrix</h3>
+        <div style="overflow-x:auto;margin-top:12px;">
+          <table class="table">
+            <thead><tr><th>Persona</th><th>Angle</th><th>Sample hook</th></tr></thead>
+            <tbody>
+              <sc-for list="{{ report.messaging }}" as="m" hint-placeholder-count="4">
+                <tr><td>{{ m.persona }}</td><td>{{ m.angle }}</td><td class="text-muted">{{ m.hook }}</td></tr>
+              </sc-for>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 style="margin-top:40px;">90-day GTM roadmap</h3>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13.8px;margin-top:12px;">
+          <sc-for list="{{ report.roadmap }}" as="ph" hint-placeholder-count="3">
+            <div class="card elev-sm">
+              <div class="card-kicker">{{ ph.label }}</div>
+              <ul style="margin:8px 0 0;padding-left:18px;font-size:14px;line-height:1.7;color:color-mix(in srgb, var(--color-text) 82%, transparent);">
+                <sc-for list="{{ ph.actions }}" as="act" hint-placeholder-count="3">
+                  <li>{{ act }}</li>
+                </sc-for>
+              </ul>
+            </div>
+          </sc-for>
+        </div>
+
+        <h3 style="margin-top:40px;">Target KPIs</h3>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:13.8px;margin-top:12px;">
+          <sc-for list="{{ report.kpis }}" as="k" hint-placeholder-count="5">
+            <div class="card elev-sm" style="text-align:center;">
+              <div style="font-family:var(--font-heading);font-weight:400;font-size:26px;font-feature-settings:'tnum' 1;">{{ k.value }}</div>
+              <div style="font-size:11.5px;color:color-mix(in srgb, var(--color-text) 60%, transparent);margin-top:4px;letter-spacing:0.03em;text-transform:uppercase;">{{ k.label }}</div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </sc-if>
+  </section>
+
+  <hr class="hr" />
+
+  <!-- TECH STACK -->
+  <section id="stack" style="padding:56px 0;">
+    <h6 style="color:color-mix(in srgb, var(--color-text) 55%, transparent);">Under the hood</h6>
+    <h2 style="margin-top:8px;">Tech stack.</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13.8px;margin-top:24px;">
+      <sc-for list="{{ stack }}" as="s" hint-placeholder-count="6">
+        <div class="card elev-sm">
+          <span class="tag tag-outline">{{ s.name }}</span>
+          <p class="card-body" style="margin-top:10px;">{{ s.role }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <hr class="hr" />
+
+  <!-- SKILLS DEMONSTRATED -->
+  <section id="skills" style="padding:56px 0;">
+    <h6 style="color:color-mix(in srgb, var(--color-text) 55%, transparent);">What this project demonstrates</h6>
+    <h2 style="margin-top:8px;">Skills, end to end.</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13.8px;margin-top:24px;">
+      <div class="card elev-sm">
+        <div class="card-title">Agentic system design</div>
+        <p class="card-body">Decomposing one goal into six coordinated specialist agents with a clear orchestration and hand-off pattern.</p>
+      </div>
+      <div class="card elev-sm">
+        <div class="card-title">Market research &amp; synthesis</div>
+        <p class="card-body">Grounding the opportunity score and channel mix in real 2026 solar CAC and policy data, not guesses.</p>
+      </div>
+      <div class="card elev-sm">
+        <div class="card-title">Marketing &amp; GTM strategy</div>
+        <p class="card-body">Persona segmentation, channel/budget allocation, messaging matrices and 90-day roadmaps — core consulting deliverables.</p>
+      </div>
+      <div class="card elev-sm">
+        <div class="card-title">Data &amp; analytics</div>
+        <p class="card-body">SQL-backed data modeling and CAC/CPL math that scales sensibly with budget, product and market inputs.</p>
+      </div>
+      <div class="card elev-sm">
+        <div class="card-title">Product &amp; prompt engineering</div>
+        <p class="card-body">Designing the LLM's reasoning steps and structured outputs so six agents stay consistent and useful.</p>
+      </div>
+      <div class="card elev-sm">
+        <div class="card-title">Stakeholder-ready storytelling</div>
+        <p class="card-body">Presenting a technical system as a clear, investor-ready product a non-technical reader can act on.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="hr" />
+
+  <!-- ABOUT / FOOTER -->
+  <section id="about" style="padding:48px 0 64px;">
+    <h3>About this project</h3>
+    <p style="font-size:15.5px;max-width:64ch;color:color-mix(in srgb, var(--color-text) 78%, transparent);">Built by Shrey Rathod — MS Marketing Analytics, University of Rochester.</p>
+    <div style="display:flex;gap:13.8px;align-items:center;margin-top:12px;flex-wrap:wrap;">
+      <a href="https://www.linkedin.com/in/shreyrathod01/" target="_blank" rel="noopener" class="btn btn-secondary">View LinkedIn</a>
+      <span class="tag tag-neutral">Demonstration prototype — simulated agent output</span>
+    </div>
+    <p style="font-size:12.5px;color:color-mix(in srgb, var(--color-text) 55%, transparent);margin-top:24px;">This site is a portfolio demo. The problem stats above cite public 2026 market research; the live report's numbers are rule-based simulations calibrated to those benchmarks, not real-time data.</p>
+  </section>
+
+</div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  AGENTS = [
+    { key: 'market', name: 'Market & Demand' },
+    { key: 'competitor', name: 'Competitor Intelligence' },
+    { key: 'persona', name: 'Persona & Segmentation' },
+    { key: 'channel', name: 'Channel & Budget Mix' },
+    { key: 'messaging', name: 'Messaging & Campaign' },
+    { key: 'synth', name: 'GTM Synthesizer' },
+  ];
+  STACK = [
+    { name: 'Python', role: 'Orchestrates the agent pipeline and shared data models.' },
+    { name: 'LangGraph / LangChain', role: 'Coordinates the six specialist agents as a stateful graph.' },
+    { name: 'SQL', role: 'Stores market, competitor and campaign data agents read and write.' },
+    { name: 'LLM (Claude / GPT)', role: 'Reasons over research to draft personas, messaging and the plan.' },
+    { name: 'Web search & scrape', role: 'Pulls live market, policy and competitor signal into the graph.' },
+    { name: 'Claude Artifacts', role: 'Renders this interactive demo of the finished GTM report.' },
+  ];
+
+  hashStr = (s) => {
+    let h = 0;
+    for (let i = 0; s.length > i; i++) { h = (h * 31 + s.charCodeAt(i)) | 0; }
+    return Math.abs(h);
+  };
+  money = (n) => '$' + Math.round(n).toLocaleString('en-US');
+
+  state = {
+    form: { product: 'Residential Solar', market: 'Austin, TX', budget: 25000 },
+    running: false,
+    agentDone: 0,
+    showAgentRun: false,
+    showReport: false,
+    report: null,
+  };
+
+  setProduct = (e) => this.setState((s) => ({ form: { ...s.form, product: e.target.value } }));
+  setMarket = (e) => this.setState((s) => ({ form: { ...s.form, market: e.target.value } }));
+  setBudget = (e) => this.setState((s) => ({ form: { ...s.form, budget: Number(e.target.value) } }));
+
+  scrollToDemo = () => {
+    const el = document.getElementById('demo');
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
+  runAgents = () => {
+    if (this.state.running) return;
+    this.setState({ running: true, showAgentRun: true, agentDone: 0, showReport: false });
+    this.AGENTS.forEach((_, i) => {
+      setTimeout(() => {
+        this.setState({ agentDone: i + 1 });
+        if (i === this.AGENTS.length - 1) {
+          setTimeout(() => {
+            this.setState({ running: false, showReport: true, report: this.computeReport() });
+          }, 300);
+        }
+      }, (i + 1) * 420);
+    });
+  };
+
+  computeReport() {
+    const { product, market, budget } = this.state.form;
+    const seed = this.hashStr(market || 'default market') % 100;
+    const isStorage = product === 'Solar + Storage';
+    const isCommercial = product === 'Commercial Solar';
+
+    // Score anchored to 2026 conditions: base CAC squeeze (WoodMac: CAC up 40% to $0.84/W,
+    // installs down 18-21% post-25D) makes entry harder; bigger budgets and storage/commercial
+    // deal sizes offset that.
+    let score = 46 + Math.round((budget - 5000) / 95000 * 28) + (seed % 15) - 7;
+    if (isStorage) score += 6;
+    if (isCommercial) score += 3;
+    score = Math.max(28, Math.min(96, score));
+
+    const rationale = isStorage
+      ? (market || 'This market') + ' shows strong storage attach potential (national attach ~25%); a budget this size can run paid search and referral in parallel despite the post-25D CAC squeeze.'
+      : isCommercial
+      ? (market || 'This market') + ' has enough commercial building stock to support a channel mix led by EPC partnerships and outbound, and commercial demand is not exposed to the Section 25D expiration.'
+      : (market || 'This market') + ' faces the industry-wide 2026 headwind: CAC up ~40% to $0.84/watt and residential demand down 18-21% after Section 25D expired. A local-SEO-and-referral-led entry manages that cost pressure best.';
+
+    // CAC anchors: WoodMac/SurgePV cite $800-$2,500 per residential customer; commercial deals
+    // run far higher per close given larger contract values; storage sits between.
+    const blendedCacBase = isStorage ? 1650 : isCommercial ? 4200 : 1250;
+    const cacDiscount = Math.min(0.2, budget / 550000);
+    const blendedCac = Math.round(blendedCacBase * (1 - cacDiscount));
+    const dealValue = isStorage ? 38000 : isCommercial ? 145000 : 24000;
+
+    const personas = isCommercial
+      ? [
+          { role: 'Economic buyer', name: 'Facilities Director Dana', motivation: 'Cut operating cost and hit ESG targets without capex risk.', message: 'A $0-down PPA that turns your roof into a fixed-cost hedge.' },
+          { role: 'Finance gatekeeper', name: 'CFO Marcus', motivation: 'Wants a clear payback period and predictable financing terms.', message: 'Model the payback before you sign anything.' },
+          { role: 'Sustainability lead', name: 'ESG Manager Priya', motivation: 'Needs a reportable emissions story for the annual report.', message: 'Verified carbon offset reporting bundled with every install.' },
+        ]
+      : [
+          { role: 'Primary decision-maker', name: isStorage ? 'Homeowner Elena' : 'Homeowner Marcus', motivation: isStorage ? 'Wants backup power after recent outages, plus lower bills.' : 'Wants a lower, more predictable electric bill even without the old 30% credit.', message: isStorage ? 'Never lose power again — and cut your bill significantly.' : 'Lock in real savings even after the federal credit expired.' },
+          { role: 'Value-driven skeptic', name: 'Retiree Barbara', motivation: 'Fixed income; needs the math to be undeniable and low-risk now that ITC/25D is gone.', message: 'A lease or PPA option, and your first bill shows the savings.' },
+          { role: 'Early adopter', name: 'Tech-forward Dev', motivation: 'Wants the smartest, most efficient system — happy to pay for it.', message: 'App-controlled, storage-ready, and built for the next decade.' },
+        ];
+
+    const competitors = isCommercial
+      ? [
+          { name: 'Regional EPC Co.', positioning: 'Low bid, slow install timelines.', gap: 'Win on speed-to-energize and a named project manager.' },
+          { name: 'National Roll-up', positioning: 'Brand trust, generic service.', gap: 'Win on local reference sites and faster permitting.' },
+          { name: 'Financing-First Broker', positioning: 'Sells the PPA, not the hardware.', gap: 'Win by owning both design and financing under one contract.' },
+        ]
+      : [
+          { name: 'Big-Box Installer', positioning: 'National brand, still leaning on outsourced door-to-door dealer networks.', gap: 'Dealer-network CAC is under the most margin pressure in 2026 — win with owned digital and referral instead of matching their D2D spend.' },
+          { name: 'Local Independent', positioning: 'Trusted but limited marketing reach.', gap: 'Outspend them on SEO/paid search (≈$196 avg CPL) while matching their local trust signals.' },
+          { name: 'Lead-Gen Aggregator', positioning: 'Sells the same lead to 4 installers.', gap: 'Win with direct-to-consumer offers that skip the auction entirely.' },
+        ];
+
+    const chRaw = isCommercial
+      ? [ ['EPC Partnerships', 30], ['Paid Search', 22], ['Local SEO', 16], ['Referral', 16], ['Paid Social', 10], ['Door-to-Door', 6] ]
+      : isStorage
+      ? [ ['Paid Search', 26], ['Local SEO', 22], ['Referral', 20], ['Paid Social', 16], ['Door-to-Door', 10], ['EPC Partnerships', 6] ]
+      : [ ['Local SEO', 24], ['Referral', 22], ['Paid Search', 20], ['Paid Social', 14], ['Door-to-Door', 12], ['EPC Partnerships', 8] ];
+    const maxPct = Math.max.apply(null, chRaw.map((c) => c[1]));
+    // Base CPL benchmarks (SurgePV 2026): SEO ~$196, door-to-door ~$20-50 at ~10% appt rate,
+    // referral/EPC cheaper, paid channels mid-range.
+    const cplBase = { 'Local SEO': 196, 'Paid Search': 165, 'Paid Social': 120, 'Referral': 60, 'Door-to-Door': 35, 'EPC Partnerships': 90 };
+    const channels = chRaw.map((pair) => {
+      const name = pair[0];
+      const pct = pair[1];
+      const cpl = Math.round((cplBase[name] || 100) * (isCommercial ? 3.2 : 1));
+      const cac = Math.round(blendedCac * (0.75 + (100 - pct) / 220));
+      return {
+        name, pctLabel: pct + '%',
+        cacLabel: this.money(cac), cplLabel: this.money(cpl),
+        barStyle: 'height:100%;border-radius:var(--radius-sm);background:var(--color-accent);width:' + Math.round((pct / maxPct) * 100) + '%;',
+      };
+    });
+
+    const angles = ['Bill savings', 'Backup & resilience', 'Local trust', 'Speed to install'];
+    const messaging = personas.slice(0, 2).flatMap((p) =>
+      angles.slice(0, 2).map((angle) => ({
+        persona: p.name.split(' ').slice(-1)[0],
+        angle,
+        hook: angle === 'Bill savings' ? ('See your new bill before you sign — ' + (market || 'local') + ' rates, real numbers, no expired-credit math.')
+          : angle === 'Backup & resilience' ? 'Keep the lights on during the next outage.'
+          : angle === 'Local trust' ? ('Installed by your ' + (market || 'local') + ' neighbors crew, not a national call center.')
+          : 'Quote today, permitted this week.',
+      }))
+    );
+
+    const roadmap = [
+      { label: 'Days 1–30', actions: ['Stand up local SEO + Google Business Profile', 'Launch top 2 paid search campaigns', 'Recruit first 3 referral partners'] },
+      { label: 'Days 31–60', actions: ['Add paid social retargeting', isCommercial ? 'Sign first EPC co-marketing deal' : 'Test lease/PPA-led offers in top ZIP codes', 'Publish 2 local case studies'] },
+      { label: 'Days 61–90', actions: ['Reallocate spend to best-performing channel', 'Launch referral incentive push', 'Report opportunity score v2 to leadership'] },
+    ];
+
+    const speedToLead = budget > 60000 ? 'Under 5 min' : budget > 25000 ? 'Under 15 min' : 'Under 1 hr';
+    const kpis = [
+      { label: 'Target CPL', value: this.money(Math.round(blendedCac / (isCommercial ? 9 : 6))) },
+      { label: 'Target CAC', value: this.money(blendedCac) },
+      { label: 'Speed-to-lead', value: speedToLead },
+      { label: 'Set-to-sit %', value: (isCommercial ? 58 : 46) + '%' },
+      { label: 'Close %', value: (isCommercial ? 18 : 24) + '%' },
+    ];
+
+    return { score, scoreRationale: rationale, personas, competitors, channels, messaging, roadmap, kpis, dealValue };
+  }
+
+  renderVals() {
+    const { form, running, agentDone, showAgentRun, showReport, report } = this.state;
+    const agentRunStatus = this.AGENTS.map((a, i) => {
+      const done = agentDone > i;
+      const active = i === agentDone && running;
+      const style = active
+        ? 'text-align:center;border-color:var(--color-accent);animation:pulse 1s ease-in-out infinite;'
+        : done
+        ? 'text-align:center;border-color:var(--color-accent-700);color:var(--color-accent-700);'
+        : 'text-align:center;opacity:0.45;';
+      const dotStyle = 'width:8px;height:8px;border-radius:50%;margin:0 auto 6px;background:' + (done || active ? 'var(--color-accent)' : 'var(--color-neutral-400)') + ';';
+      return { name: a.name, status: active ? 'working...' : done ? 'done' : 'queued', cardStyle: style, dotStyle };
+    });
+    return {
+      form,
+      running,
+      runLabel: running ? 'Running agents...' : 'Run the agent team',
+      budgetLabel: this.money(form.budget) + '/mo',
+      setProduct: this.setProduct,
+      setMarket: this.setMarket,
+      setBudget: this.setBudget,
+      runAgents: this.runAgents,
+      scrollToDemo: this.scrollToDemo,
+      showAgentRun,
+      agentRunStatus,
+      showReport,
+      report: report || {},
+      stack: this.STACK,
+    };
+  }
+}
+
+</script>
+</body>
+</html>
